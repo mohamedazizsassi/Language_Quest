@@ -1,0 +1,366 @@
+.onboarding-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.onboarding-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    animation: slideUp 0.6s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.onboarding-card h1 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 2em;
+    text-align: center;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+.onboarding-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    color: #333;
+    font-weight: 600;
+    font-size: 1.05em;
+}
+
+.select-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: all 0.3s;
+    background: white;
+    cursor: pointer;
+}
+
+.select-input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.level-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.level-btn {
+    padding: 14px;
+    border: 2px solid #e0e0e0;
+    background: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s;
+    color: #333;
+}
+
+.level-btn:hover {
+    border-color: #667eea;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.level-btn.selected {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-color: #667eea;
+    transform: scale(1.05);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.submit-btn:active {
+    transform: translateY(-1px);
+}
+
+.submit-btn.retry {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+/* Test Card Styles */
+.test-card {
+    max-width: 700px;
+}
+
+.test-card h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.test-info {
+    color: #666;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 0.95em;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transition: width 0.4s ease;
+    border-radius: 5px;
+}
+
+.question-counter {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-weight: 600;
+    font-size: 0.95em;
+}
+
+.question-content {
+    padding-top: 10px;
+}
+
+.question-content h3 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.3em;
+    line-height: 1.5;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option-btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 20px;
+    border: 2px solid #e0e0e0;
+    background: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: left;
+    transition: all 0.3s;
+}
+
+.option-btn:hover {
+    border-color: #667eea;
+    background: #f8f9ff;
+    transform: translateX(8px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+}
+
+.option-btn:active {
+    transform: translateX(5px);
+}
+
+.option-letter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 50%;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.option-text {
+    flex: 1;
+    color: #333;
+}
+
+/* Result Card Styles */
+.result-card {
+    text-align: center;
+    max-width: 500px;
+}
+
+.result-card h2 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.score-display {
+    margin: 30px 0 40px;
+}
+
+.score-circle {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 10px solid;
+    animation: scaleIn 0.5s ease-out;
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.score-display.passed .score-circle {
+    border-color: #4caf50;
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+}
+
+.score-display.failed .score-circle {
+    border-color: #f44336;
+    background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);
+}
+
+.score-number {
+    font-size: 3.5em;
+    font-weight: bold;
+    color: #333;
+    line-height: 1;
+}
+
+.score-label {
+    font-size: 1.3em;
+    color: #666;
+    margin-top: 5px;
+}
+
+.result-message {
+    margin: 20px 0;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.result-message.success {
+    color: #4caf50;
+}
+
+.result-message.failure {
+    color: #f44336;
+}
+
+.result-text {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 1.05em;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .onboarding-card {
+        padding: 30px 20px;
+    }
+
+    .onboarding-card h1 {
+        font-size: 1.6em;
+    }
+
+    .level-buttons {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .score-circle {
+        width: 160px;
+        height: 160px;
+        border-width: 8px;
+    }
+
+    .score-number {
+        font-size: 2.8em;
+    }
+
+    .score-label {
+        font-size: 1.1em;
+    }
+
+    .result-message {
+        font-size: 1.5em;
+    }
+}
