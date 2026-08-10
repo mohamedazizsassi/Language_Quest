@@ -134,6 +134,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - React team for the amazing framework
 - Vite for the blazing-fast build tool
 - The open-source community
-
-
-**Built with ❤️ and AI by the Language Quest Team**
